@@ -1,23 +1,89 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My Portfolio</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  background: #f5efe5;
+  color: #493b30;
+}
+header {
+  background: #e8d9c5;
+  padding: 25px;
+  text-align: center;
+}
+header h1 { font-size: 35px; }
+nav a {
+  color: #493b30;
+  margin: 12px;
+  text-decoration: none;
+}
+section {
+  max-width: 850px;
+  margin: 35px auto;
+  padding: 30px;
+  background: #fffaf2;
+  border-radius: 15px;
+}
+h2 { color: #967653; }
+.skill {
+  display: inline-block;
+  background: #e8d9c5;
+  padding: 10px 18px;
+  margin: 6px;
+  border-radius: 20px;
+}
+footer {
+  background: #e8d9c5;
+  text-align: center;
+  padding: 20px;
+}
+</style>
 </head>
 <body>
 
-    <h1>Welcome to My Portfolio</h1>
+<header>
+<h1>My Portfolio</h1>
+<p>BCA Student | Future Developer</p>
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#education">Education</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
 
-    <h2>About Me</h2>
-    <p>Hello! I am a BCA student.</p>
+<section id="about">
+<h2>About Me</h2>
+<p>Hello! I am a BCA student passionate about technology, programming and web development.</p>
+</section>
 
-    <h2>My Skills</h2>
-    <p>HTML, CSS, Python, Java</p>
+<section id="skills">
+<h2>My Skills</h2>
+<span class="skill">HTML</span>
+<span class="skill">CSS</span>
+<span class="skill">Python</span>
+<span class="skill">Java</span>
+</section>
 
-    <h2>My Education</h2>
-    <p>Bachelor of Computer Applications</p>
+<section id="education">
+<h2>My Education</h2>
+<p>Bachelor of Computer Applications (BCA)</p>
+</section>
 
-    <h2>Contact</h2>
-    <p>Email: yourmail@gmail.com</p>
+<section id="contact">
+<h2>Contact Me</h2>
+<p>Email: yourmail@gmail.com</p>
+</section>
+
+<footer>
+<p>© 2026 My Portfolio | Designed with Care</p>
+</footer>
 
 </body>
 </html>
